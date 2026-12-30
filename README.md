@@ -1,5 +1,13 @@
 # Automatic Light Detection Based, LED Control System
 
+[Tinkercad simulation](https://www.tinkercad.com/things/fi7ivbuXZ2q-light-detection-system/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fdesigns%2Fall)
+
+![LED ON](images/Captură%20de%20ecran%202026-12-30%20111506.png)
+
+![LED OFF](images/Captură%20de%20ecran%202026-12-30%20111523.png)
+
+> This simulation was designed and tested exclusively usign Tinkercad Circuits.
+
 ## Project Description
  This project uses an **Arduino Uno**, to which a **photoresistor** is connected, that will increase it's resistance as the light around it decreases, thus turning on a **LED** after going bellow a given light level.
  The ADC and light percentage values will be displayed on an **I2C LCD display**.
